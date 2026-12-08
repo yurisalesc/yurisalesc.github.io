@@ -1,0 +1,13 @@
+import type {Locale} from '@/lib/i18n';
+import type {Article,Repository} from '@/lib/content';
+import {tr,localHref} from '@/lib/i18n';
+import {FeaturedProjects} from './featured-projects';
+import {ArticleRow} from './ui';
+import { Code2, BookOpen } from 'lucide-react';
+import { Github } from '@/app/brands';
+export function Home({lang,articles:all}:{lang:Locale,articles:Article[]}){
+
+ const t=(pt:string,en:string)=>tr(lang,pt,en);
+ const articles=all.slice(0,3);
+ return <><section className="hero hero-background"><div className="hero-content"><div className="eyebrow"><span className="eyebrow-line"/> {t('ENGENHEIRO DE SOFTWARE · BRASIL','SOFTWARE ENGINEER · BRAZIL')}</div><h1>Yuri<br/><span>Costa.</span></h1><p>{t('Engenharia de software, código aberto e inteligência artificial. Um espaço para explorar ideias, compartilhar conhecimento e construir coisas úteis.','Software engineering, open source and artificial intelligence. A space to explore ideas, share knowledge and build useful things.')}</p><div className="hero-cta"><a className="button primary" href={localHref("/projects",lang)}><Code2 size={19}/> {t('Explorar projetos','Explore projects')}</a><a className="button secondary" href="https://github.com/yurisalesc" target="_blank" rel="noreferrer"><Github size={18}/> GitHub</a></div><div className="hero-tech"><span>PYTHON</span><span>DJANGO</span><span>FASTAPI</span><span>LLMs</span></div></div><div className="hero-frequency"><span>夜のコーディング</span><span>FM 87.5 · STEREO</span></div><div className="hero-signature">YURI'S DIGITAL SPACE</div></section><section className="section"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> {t('CÓDIGO & CRIAÇÃO','CODE & CREATION')}</div><h2>{t('Projetos em destaque','Featured projects')}</h2><p>{t('Alguns dos projetos que estou construindo e compartilhando.','A few projects I am building and sharing.')}</p></div><a className="text-link" href={localHref("/projects",lang)}>{t('Todos os projetos','All projects')}</a></div><FeaturedProjects lang={lang} compact/></section><section className="section latest"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> {t('ESCRITA & IDEIAS','WRITING & IDEAS')}</div><h2>{t('Últimos artigos','Latest articles')}</h2><p>{t('Textos sobre software, tecnologia e aprendizado contínuo.','Writing about software, technology and continuous learning.')}</p></div><a className="text-link" href={localHref("/blog",lang)}><BookOpen size={17}/> {t('Ver blog','Read blog')}</a></div><div className="article-list">{articles.map(a=><ArticleRow key={a.source+a.id} a={a} lang={lang}/>)}</div></section></>
+}

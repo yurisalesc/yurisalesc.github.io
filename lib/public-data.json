@@ -1,0 +1,355 @@
+{
+  "repos": [
+    {
+      "name": "agents-for-everything",
+      "url": "https://github.com/yurisalesc/agents-for-everything"
+    },
+    {
+      "name": "cccat16_1",
+      "url": "https://github.com/yurisalesc/cccat16_1"
+    },
+    {
+      "name": "distribuicao-grupos-metodos-estatisticos",
+      "url": "https://github.com/yurisalesc/distribuicao-grupos-metodos-estatisticos"
+    },
+    {
+      "name": "educa",
+      "url": "https://github.com/yurisalesc/educa"
+    },
+    {
+      "name": "gdg-books-streamlit",
+      "url": "https://github.com/yurisalesc/gdg-books-streamlit"
+    },
+    {
+      "name": "go-api",
+      "url": "https://github.com/yurisalesc/go-api"
+    },
+    {
+      "name": "go-crud-api",
+      "url": "https://github.com/yurisalesc/go-crud-api"
+    },
+    {
+      "name": "jjnerd",
+      "url": "https://github.com/yurisalesc/jjnerd"
+    },
+    {
+      "name": "juridico-mcp",
+      "url": "https://github.com/yurisalesc/juridico-mcp"
+    },
+    {
+      "name": "langchain-gemini-notebooks",
+      "url": "https://github.com/yurisalesc/langchain-gemini-notebooks"
+    },
+    {
+      "name": "llama3-rag",
+      "url": "https://github.com/yurisalesc/llama3-rag"
+    },
+    {
+      "name": "llm-agents-experiments",
+      "url": "https://github.com/yurisalesc/llm-agents-experiments"
+    },
+    {
+      "name": "mario-ai",
+      "url": "https://github.com/yurisalesc/mario-ai"
+    },
+    {
+      "name": "minicurso-python-para-engenharia-e-ia",
+      "url": "https://github.com/yurisalesc/minicurso-python-para-engenharia-e-ia"
+    },
+    {
+      "name": "missas-perto-de-mim",
+      "url": "https://github.com/yurisalesc/missas-perto-de-mim"
+    },
+    {
+      "name": "my-next-contrib",
+      "url": "https://github.com/yurisalesc/my-next-contrib"
+    },
+    {
+      "name": "odysee-android",
+      "url": "https://github.com/yurisalesc/odysee-android"
+    },
+    {
+      "name": "optimizing-your-django-orm-queries-talk",
+      "url": "https://github.com/yurisalesc/optimizing-your-django-orm-queries-talk"
+    },
+    {
+      "name": "poc-legal-llm",
+      "url": "https://github.com/yurisalesc/poc-legal-llm"
+    },
+    {
+      "name": "quake-stream",
+      "url": "https://github.com/yurisalesc/quake-stream"
+    },
+    {
+      "name": "rag-juridico",
+      "url": "https://github.com/yurisalesc/rag-juridico"
+    },
+    {
+      "name": "refactoring",
+      "url": "https://github.com/yurisalesc/refactoring"
+    },
+    {
+      "name": "separador-rreo",
+      "url": "https://github.com/yurisalesc/separador-rreo"
+    },
+    {
+      "name": "skill-aggregator",
+      "url": "https://github.com/yurisalesc/skill-aggregator"
+    },
+    {
+      "name": "spotify-openai",
+      "url": "https://github.com/yurisalesc/spotify-openai"
+    }
+  ],
+  "articles": [
+    {
+      "id": "fallback-0",
+      "slug": "utilizando-o-modulo-motor-fan-l9110-com-arduino-498p",
+      "title": "Utilizando o módulo Motor Fan L9110 com Arduino",
+      "url": "https://dev.to/yurisales/utilizando-o-modulo-motor-fan-l9110-com-arduino-498p",
+      "date": "2025-08-27",
+      "minutes": 3,
+      "tags": [],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "fallback-1",
+      "slug": "uncovering-generative-artificial-intelligence-and-llms-a-brief-introduction-4ge2",
+      "title": "Uncovering Generative Artificial Intelligence and LLMs: A Brief Introduction",
+      "url": "https://dev.to/yurisales/uncovering-generative-artificial-intelligence-and-llms-a-brief-introduction-4ge2",
+      "date": "2024-03-02",
+      "minutes": 2,
+      "tags": [
+        "generativeai",
+        "llm"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "fallback-2",
+      "slug": "14-mentoring-apprenticeship-and-craftsmanship-tips-from-the-clean-coder-2c8h",
+      "title": "#14 Mentoring, Apprenticeship, and Craftsmanship - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/14-mentoring-apprenticeship-and-craftsmanship-tips-from-the-clean-coder-2c8h",
+      "date": "2020-10-11",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "fallback-3",
+      "slug": "13-teams-and-projects-tips-from-the-clean-coder-5blm",
+      "title": "#13 Teams and Projects - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/13-teams-and-projects-tips-from-the-clean-coder-5blm",
+      "date": "2020-10-04",
+      "minutes": 3,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "fallback-4",
+      "slug": "12-collaboration-tips-from-the-clean-coder-b6g",
+      "title": "#12 Collaboration - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/12-collaboration-tips-from-the-clean-coder-b6g",
+      "date": "2020-09-27",
+      "minutes": 3,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "fallback-5",
+      "slug": "11-pressure-tips-from-the-clean-coder-40i1",
+      "title": "#11 Pressure - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/11-pressure-tips-from-the-clean-coder-40i1",
+      "date": "2020-09-20",
+      "minutes": 3,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-0",
+      "slug": "10-estimation-tips-from-the-clean-coder-59kp",
+      "title": "#10 Estimation - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/10-estimation-tips-from-the-clean-coder-59kp",
+      "date": "2020-09-13",
+      "minutes": 6,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-3",
+      "slug": "9-time-management-part-2-tips-from-the-clean-coder-1jem",
+      "title": "#9 Time Management (part 2) - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/9-time-management-part-2-tips-from-the-clean-coder-1jem",
+      "date": "2020-09-09",
+      "minutes": 5,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-1",
+      "slug": "9-time-management-part-1-tips-from-the-clean-coder-3l2j",
+      "title": "#9 Time Management (part 1) - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/9-time-management-part-1-tips-from-the-clean-coder-3l2j",
+      "date": "2020-09-06",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-4",
+      "slug": "8-testing-strategies-tips-from-the-clean-coder-2mi8",
+      "title": "#8 Testing Strategies - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/8-testing-strategies-tips-from-the-clean-coder-2mi8",
+      "date": "2020-08-30",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-5",
+      "slug": "7-acceptance-testing-tips-from-the-clean-coder-2j8g",
+      "title": "#7 Acceptance Testing - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/7-acceptance-testing-tips-from-the-clean-coder-2j8g",
+      "date": "2020-08-24",
+      "minutes": 7,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-6",
+      "slug": "6-practicing-tips-from-the-clean-coder-18cf",
+      "title": "#6 Practicing - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/6-practicing-tips-from-the-clean-coder-18cf",
+      "date": "2020-08-17",
+      "minutes": 5,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-7",
+      "slug": "5-test-driven-development-tips-from-the-clean-coder-35mn",
+      "title": "#5 Test-Driven Development - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/5-test-driven-development-tips-from-the-clean-coder-35mn",
+      "date": "2020-08-09",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-8",
+      "slug": "4-coding-part-2-tips-from-the-clean-coder-4mf6",
+      "title": "#4 Coding (Part 2) - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/4-coding-part-2-tips-from-the-clean-coder-4mf6",
+      "date": "2020-08-02",
+      "minutes": 7,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-9",
+      "slug": "4-coding-part-1-tips-from-the-clean-coder-4gii",
+      "title": "#4 Coding (Part 1) - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/4-coding-part-1-tips-from-the-clean-coder-4gii",
+      "date": "2020-08-02",
+      "minutes": 5,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-10",
+      "slug": "3-saying-yes-tips-from-the-clean-coder-24ni",
+      "title": "#3 Saying Yes - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/3-saying-yes-tips-from-the-clean-coder-24ni",
+      "date": "2020-07-26",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-11",
+      "slug": "2-saying-no-tips-from-the-clean-coder-2pp1",
+      "title": "#2 Saying No - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/2-saying-no-tips-from-the-clean-coder-2pp1",
+      "date": "2020-07-19",
+      "minutes": 4,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    },
+    {
+      "id": "archive-2",
+      "slug": "1-professionalism-tips-from-the-clean-coder-ba0",
+      "title": "#1 Professionalism - Tips from The Clean Coder",
+      "url": "https://dev.to/yurisales/1-professionalism-tips-from-the-clean-coder-ba0",
+      "date": "2020-07-11",
+      "minutes": 6,
+      "tags": [
+        "tips",
+        "habits"
+      ],
+      "description": "",
+      "source": "dev"
+    }
+  ]
+}
