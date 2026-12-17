@@ -7,6 +7,7 @@ import {Home} from './Home';
 import {About} from './About';
 import {ProjectPage} from './ProjectPage';
 import {Blog} from './Blog';
+import {Talks} from './Talks';
 import {Markdown} from '@/lib/markdown';
 import {tr,localeName,localHref,formatDate,assetHref,type Locale} from '@/lib/i18n';
 import type {Article,Repository} from '@/lib/content';
@@ -41,6 +42,7 @@ function App(){
  else if(path==='/about')page=<About lang={lang}/>;
  else if(path==='/projects')page=<Projects/>;
  else if(path==='/blog')page=<FeedPage/>;
+ else if(path==='/talks')page=<Talks lang={lang}/>;
  else {const m=path.match(/^\/blog\/dev\/([a-z0-9-]{1,250})$/);page=m?<Reading slug={m[1]}/>:<Missing/>}
  return <><Header lang={lang} path={path}/><main className="shell main">{page}</main><footer className="shell footer"><div><a className="footer-name" href={localHref('/',lang)}>YC<span>.</span></a><p>© {new Date().getFullYear()} Yuri Costa · {t('Feito para a web.','Built for the web.')}</p></div><div className="footer-right"><div className="footer-social"><a href="https://github.com/yurisalesc" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19}/></a><a href="https://dev.to/yurisales" target="_blank" rel="noreferrer" aria-label="DEV Community"><BookOpen size={19}/></a><a href="https://linkedin.com/in/yuriscosta" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19}/></a></div><span>BUILD. WRITE. REPEAT.</span></div></footer></>;
 }
