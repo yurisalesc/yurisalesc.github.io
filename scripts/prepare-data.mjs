@@ -14,7 +14,10 @@ const slugOk=v=>typeof v==='string'&&/^[a-z0-9-]{1,250}$/.test(v);
 const validAuthor=v=>['yurisales','yuricosta'].includes(String(v??'').toLowerCase());
 const safeDevUrl=u=>{try{const x=new URL(u);return x.protocol==='https:'&&x.hostname==='dev.to'&&validAuthor(x.pathname.split('/')[1])&&slugOk(x.pathname.split('/')[2])}catch{return false}};
 async function get(url){
- const r=await fetch(url,{headers:{Accept:url.startsWith('https://api.github.com/')?'application/vnd.github+json':'application/json','User-Agent':'Yuri-Costa-Portfolio/1.0'},signal:AbortSignal.timeout(12000)});
+ const github=url.startsWith('https://api.github.com/');
+ const headers={Accept:github?'application/vnd.github+json':'application/json','User-Agent':'Yuri-Costa-Portfolio/1.0'};
+ if(github&&process.env.GITHUB_TOKEN)headers.Authorization='Bearer '+process.env.GITHUB_TOKEN;
+ const r=await fetch(url,{headers,signal:AbortSignal.timeout(12000)});
  if(!r.ok)throw new Error(new URL(url).hostname+' HTTP '+r.status);
  return r.json();
 }

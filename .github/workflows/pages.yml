@@ -37,6 +37,8 @@ jobs:
       - run: npm ci
 
       - name: Import public articles and repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             npm run sync -- --strict
