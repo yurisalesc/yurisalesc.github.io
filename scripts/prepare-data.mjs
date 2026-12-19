@@ -13,13 +13,14 @@ try{data=JSON.parse(await readFile(file,'utf8'))}catch{}
 const slugOk=v=>typeof v==='string'&&/^[a-z0-9-]{1,250}$/.test(v);
 const validAuthor=v=>['yurisales','yuricosta'].includes(String(v??'').toLowerCase());
 const safeDevUrl=u=>{try{const x=new URL(u);return x.protocol==='https:'&&x.hostname==='dev.to'&&validAuthor(x.pathname.split('/')[1])&&slugOk(x.pathname.split('/')[2])}catch{return false}};
-async function get(url){
+async function get(url,kind='json'){
  const github=url.startsWith('https://api.github.com/');
- const headers={Accept:github?'application/vnd.github+json':'application/json','User-Agent':'Yuri-Costa-Portfolio/1.0'};
+ const headers={Accept:github?'application/vnd.github+json':kind==='text'?'application/rss+xml, application/xml, text/xml':'application/json','User-Agent':'Yuri-Costa-Portfolio/1.0'};
  if(github&&process.env.GITHUB_TOKEN)headers.Authorization='Bearer '+process.env.GITHUB_TOKEN;
- const r=await fetch(url,{headers,signal:AbortSignal.timeout(12000)});
+ // DEV's CDN can keep a gzip variant of the public article listing for up to 48h.
+ const r=await fetch(url,{headers,cache:'no-store',signal:AbortSignal.timeout(12000)});
  if(!r.ok)throw new Error(new URL(url).hostname+' HTTP '+r.status);
- return r.json();
+ return kind==='text'?r.text():r.json();
 }
 async function list(url){
  const result=[];
@@ -31,11 +32,41 @@ async function list(url){
  }
  return result;
 }
+async function fetchDevArticles(){
+ // The username listing is the cache key that went stale; /latest and the RSS
+ // feed are fetched as well so a newly published post is not dropped.
+ const pages=await Promise.allSettled([
+  list('https://dev.to/api/articles?username=yurisales&per_page=100'),
+  list('https://dev.to/api/articles/latest?username=yurisales&per_page=100')
+ ]);
+ const rows=[], known=new Set();
+ for(const page of pages){
+  if(page.status!=='fulfilled'){console.warn('DEV list:',String(page.reason)); continue}
+  for(const a of page.value){
+   if(!a?.slug||known.has(a.slug))continue;
+   rows.push(a); known.add(a.slug);
+  }
+ }
+ try{
+  const xml=await get('https://dev.to/feed/yurisales','text');
+  for(const m of xml.matchAll(/<item>[\s\S]*?<link>(https:\/\/dev\.to\/[^<]+)<\/link>/g)){
+   if(!safeDevUrl(m[1]))continue;
+   const slug=new URL(m[1]).pathname.split('/')[2];
+   if(known.has(slug))continue;
+   try{
+    const a=await get('https://dev.to/api/articles/'+new URL(m[1]).pathname.split('/').filter(Boolean).slice(0,2).map(encodeURIComponent).join('/'));
+    rows.push(a); known.add(slug);
+   }catch(e){console.warn('DEV article unavailable:',slug)}
+  }
+ }catch(e){console.warn('DEV feed:',String(e))}
+ if(!rows.length)throw new Error('Invalid upstream data');
+ return rows;
+}
 const article=a=>({id:String(a.id),slug:a.slug,title:a.title,description:a.description??'',date:a.published_at??a.created_at,tags:Array.isArray(a.tag_list)?a.tag_list:typeof a.tags==='string'?a.tags.split(',').map(x=>x.trim()):[],minutes:a.reading_time_minutes??1,source:'dev',url:a.url});
 await mkdir('public/data/articles',{recursive:true});
 if(process.argv.includes('--sync')){
  const [dev,github]=await Promise.allSettled([
-   list('https://dev.to/api/articles?username=yurisales&per_page=100'),
+   fetchDevArticles(),
    list('https://api.github.com/users/yurisalesc/repos?per_page=100&sort=updated&type=owner')
  ]);
  if(dev.status==='fulfilled'){

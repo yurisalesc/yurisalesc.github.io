@@ -1,0 +1,558 @@
+{
+  "articles": [
+    {
+      "id": "5289105",
+      "slug": "aprendendo-go-construindo-um-pipeline-de-dados-sismicos-reais-com-go-e-sqlite-2ei7",
+      "title": "Aprendendo Go: construindo um pipeline de dados sísmicos reais com Go e SQLite",
+      "description": "Aprenda Go construindo um pipeline que coleta dados reais de terremotos, armazena eventos em SQLite e disponibiliza uma API de consulta. Um tutorial prático sobre pacotes, structs, HTTP, persistência e testes.",
+      "date": "2026-12-18T01:58:00Z",
+      "tags": [
+        "go",
+        "sqlite",
+        "api",
+        "programação"
+      ],
+      "minutes": 18,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/aprendendo-go-construindo-um-pipeline-de-dados-sismicos-reais-com-go-e-sqlite-2ei7"
+    },
+    {
+      "id": "2802121",
+      "slug": "utilizando-o-modulo-motor-fan-l9110-com-arduino-498p",
+      "title": "Utilizando o módulo Motor Fan L9110 com Arduino",
+      "description": "Neste artigo, vamos entender o que é o Motor Fan L9110, como funciona e colocaremos a mão na massa construindo um projeto simples.",
+      "date": "2025-08-27T04:15:10Z",
+      "tags": [],
+      "minutes": 3,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/utilizando-o-modulo-motor-fan-l9110-com-arduino-498p"
+    },
+    {
+      "id": "1778426",
+      "slug": "uncovering-generative-artificial-intelligence-and-llms-a-brief-introduction-4ge2",
+      "title": "Uncovering Generative Artificial Intelligence and LLMs: A Brief Introduction",
+      "description": "With the popularization of tools such as ChatGPT, Google Bard (currently Gemini), and other similar applications, which generate responses based on what the user asks, the machinery behind these innovations also came to light.",
+      "date": "2024-03-02T23:00:20Z",
+      "tags": [
+        "gpt4",
+        "generativeai",
+        "llm",
+        "largelanguagemodels"
+      ],
+      "minutes": 2,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/uncovering-generative-artificial-intelligence-and-llms-a-brief-introduction-4ge2"
+    },
+    {
+      "id": "482703",
+      "slug": "14-mentoring-apprenticeship-and-craftsmanship-tips-from-the-clean-coder-2c8h",
+      "title": "#14 Mentoring, Apprenticeship, and Craftsmanship - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-10-11T12:55:43Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/14-mentoring-apprenticeship-and-craftsmanship-tips-from-the-clean-coder-2c8h"
+    },
+    {
+      "id": "472916",
+      "slug": "13-teams-and-projects-tips-from-the-clean-coder-5blm",
+      "title": "#13 Teams and Projects - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-10-04T20:01:58Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 3,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/13-teams-and-projects-tips-from-the-clean-coder-5blm"
+    },
+    {
+      "id": "466160",
+      "slug": "12-collaboration-tips-from-the-clean-coder-b6g",
+      "title": "#12 Collaboration - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-09-27T14:39:32Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 3,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/12-collaboration-tips-from-the-clean-coder-b6g"
+    },
+    {
+      "id": "460167",
+      "slug": "11-pressure-tips-from-the-clean-coder-40i1",
+      "title": "#11 Pressure - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-09-20T12:38:13Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 3,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/11-pressure-tips-from-the-clean-coder-40i1"
+    },
+    {
+      "id": "454287",
+      "slug": "10-estimation-tips-from-the-clean-coder-59kp",
+      "title": "#10 Estimation - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-09-13T15:04:37Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 6,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/10-estimation-tips-from-the-clean-coder-59kp"
+    },
+    {
+      "id": "447443",
+      "slug": "9-time-management-part-2-tips-from-the-clean-coder-1jem",
+      "title": "#9 Time Management (part 2) - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-09-09T23:39:38Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 5,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/9-time-management-part-2-tips-from-the-clean-coder-1jem"
+    },
+    {
+      "id": "447442",
+      "slug": "9-time-management-part-1-tips-from-the-clean-coder-3l2j",
+      "title": "#9 Time Management (part 1) - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-09-06T13:52:14Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/9-time-management-part-1-tips-from-the-clean-coder-3l2j"
+    },
+    {
+      "id": "440541",
+      "slug": "8-testing-strategies-tips-from-the-clean-coder-2mi8",
+      "title": "#8 Testing Strategies - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-08-30T13:45:40Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/8-testing-strategies-tips-from-the-clean-coder-2mi8"
+    },
+    {
+      "id": "434476",
+      "slug": "7-acceptance-testing-tips-from-the-clean-coder-2j8g",
+      "title": "#7 Acceptance Testing - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-08-24T00:16:29Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 7,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/7-acceptance-testing-tips-from-the-clean-coder-2j8g"
+    },
+    {
+      "id": "428760",
+      "slug": "6-practicing-tips-from-the-clean-coder-18cf",
+      "title": "#6 Practicing - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-08-17T00:24:09Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 5,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/6-practicing-tips-from-the-clean-coder-18cf"
+    },
+    {
+      "id": "421856",
+      "slug": "5-test-driven-development-tips-from-the-clean-coder-35mn",
+      "title": "#5 Test-Driven Development - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-08-09T15:51:28Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/5-test-driven-development-tips-from-the-clean-coder-35mn"
+    },
+    {
+      "id": "416412",
+      "slug": "4-coding-part-2-tips-from-the-clean-coder-4mf6",
+      "title": "#4 Coding (Part 2) - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob. ",
+      "date": "2020-08-02T23:55:05Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 7,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/4-coding-part-2-tips-from-the-clean-coder-4mf6"
+    },
+    {
+      "id": "415748",
+      "slug": "4-coding-part-1-tips-from-the-clean-coder-4gii",
+      "title": "#4 Coding (Part 1) - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob. ",
+      "date": "2020-08-02T14:03:07Z",
+      "tags": [
+        "tips",
+        "habits",
+        "beginners",
+        "productivity"
+      ],
+      "minutes": 5,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/4-coding-part-1-tips-from-the-clean-coder-4gii"
+    },
+    {
+      "id": "409144",
+      "slug": "3-saying-yes-tips-from-the-clean-coder-24ni",
+      "title": "#3 Saying Yes - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-07-26T15:13:30Z",
+      "tags": [
+        "tips",
+        "softwaredevelopment",
+        "habits",
+        "begginers"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/3-saying-yes-tips-from-the-clean-coder-24ni"
+    },
+    {
+      "id": "403856",
+      "slug": "2-saying-no-tips-from-the-clean-coder-2pp1",
+      "title": "#2 Saying No - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-07-19T12:06:49Z",
+      "tags": [
+        "tips",
+        "softwaredevelopment",
+        "habits",
+        "begginers"
+      ],
+      "minutes": 4,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/2-saying-no-tips-from-the-clean-coder-2pp1"
+    },
+    {
+      "id": "393347",
+      "slug": "1-professionalism-tips-from-the-clean-coder-ba0",
+      "title": "#1 Professionalism - Tips from The Clean Coder",
+      "description": "Some tips from the book The Clean Coder, by Uncle Bob.",
+      "date": "2020-07-11T21:13:30Z",
+      "tags": [
+        "tips",
+        "softwaredevelopment",
+        "habits",
+        "begginers"
+      ],
+      "minutes": 6,
+      "source": "dev",
+      "url": "https://dev.to/yurisales/1-professionalism-tips-from-the-clean-coder-ba0"
+    }
+  ],
+  "repos": [
+    {
+      "name": "quake-stream",
+      "url": "https://github.com/yurisalesc/quake-stream",
+      "description": "",
+      "language": "Go",
+      "stars": 1,
+      "homepage": null,
+      "updated": "2026-12-18T19:11:10Z",
+      "fork": false
+    },
+    {
+      "name": "skill-aggregator",
+      "url": "https://github.com/yurisalesc/skill-aggregator",
+      "description": "Organize blocos Markdown para compor skills reutilizáveis.",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": "https://skill-aggregator-omega.vercel.app",
+      "updated": "2026-12-05T20:36:54Z",
+      "fork": false
+    },
+    {
+      "name": "juridico-mcp",
+      "url": "https://github.com/yurisalesc/juridico-mcp",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-12-03T17:28:16Z",
+      "fork": false
+    },
+    {
+      "name": "my-next-contrib",
+      "url": "https://github.com/yurisalesc/my-next-contrib",
+      "description": "Descubra sua próxima contribuição no GitHub.",
+      "language": null,
+      "stars": 1,
+      "homepage": null,
+      "updated": "2026-12-02T02:27:52Z",
+      "fork": false
+    },
+    {
+      "name": "agents-for-everything",
+      "url": "https://github.com/yurisalesc/agents-for-everything",
+      "description": "Open-source, framework-agnostic library of 571 verified composable AI agents across 54 categories, 22 teams, 12 runnable recipes, and 36 MCP servers. JSON Schema I/O (afe/v1 + v2), A2A discovery registry, S0-S4 safety tiers, 8,350+ evals, local Ollama support, Python/TS SDKs & Agent Skills.",
+      "language": null,
+      "stars": 0,
+      "homepage": "https://github.com/rupeshbharambe24/agents-for-everything/blob/main/CATALOG.md",
+      "updated": "2026-11-30T12:53:45Z",
+      "fork": true
+    },
+    {
+      "name": "rag-juridico",
+      "url": "https://github.com/yurisalesc/rag-juridico",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-11-25T15:04:04Z",
+      "fork": false
+    },
+    {
+      "name": "odysee-android",
+      "url": "https://github.com/yurisalesc/odysee-android",
+      "description": "The Odysee Android app with wallet functionality",
+      "language": null,
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-11-24T21:51:32Z",
+      "fork": true
+    },
+    {
+      "name": "missas-perto-de-mim",
+      "url": "https://github.com/yurisalesc/missas-perto-de-mim",
+      "description": "Aplicação web para encontrar horários de missas próximas.",
+      "language": "Python",
+      "stars": 3,
+      "homepage": "https://missaspertodemim.com.br",
+      "updated": "2026-11-21T19:44:38Z",
+      "fork": false
+    },
+    {
+      "name": "separador-rreo",
+      "url": "https://github.com/yurisalesc/separador-rreo",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-10-08T13:06:38Z",
+      "fork": false
+    },
+    {
+      "name": "distribuicao-grupos-metodos-estatisticos",
+      "url": "https://github.com/yurisalesc/distribuicao-grupos-metodos-estatisticos",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-04-26T19:10:53Z",
+      "fork": false
+    },
+    {
+      "name": "minicurso-python-para-engenharia-e-ia",
+      "url": "https://github.com/yurisalesc/minicurso-python-para-engenharia-e-ia",
+      "description": "Minicurso de Python para engenharia e inteligência artificial.",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-04-18T11:12:16Z",
+      "fork": false
+    },
+    {
+      "name": "mario-ai",
+      "url": "https://github.com/yurisalesc/mario-ai",
+      "description": "O seu tradutor de artigos acadêmicos",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2026-04-09T00:33:28Z",
+      "fork": false
+    },
+    {
+      "name": "jjnerd",
+      "url": "https://github.com/yurisalesc/jjnerd",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2025-11-06T02:05:44Z",
+      "fork": false
+    },
+    {
+      "name": "poc-legal-llm",
+      "url": "https://github.com/yurisalesc/poc-legal-llm",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2025-09-19T04:45:43Z",
+      "fork": false
+    },
+    {
+      "name": "go-crud-api",
+      "url": "https://github.com/yurisalesc/go-crud-api",
+      "description": "A simple API Crud with Go, Postgres and Docker.",
+      "language": "Go",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-11-24T15:12:57Z",
+      "fork": false
+    },
+    {
+      "name": "llm-agents-experiments",
+      "url": "https://github.com/yurisalesc/llm-agents-experiments",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-10-02T19:34:36Z",
+      "fork": false
+    },
+    {
+      "name": "langchain-gemini-notebooks",
+      "url": "https://github.com/yurisalesc/langchain-gemini-notebooks",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-09-27T18:14:08Z",
+      "fork": false
+    },
+    {
+      "name": "gdg-books-streamlit",
+      "url": "https://github.com/yurisalesc/gdg-books-streamlit",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-07-27T01:38:04Z",
+      "fork": false
+    },
+    {
+      "name": "go-api",
+      "url": "https://github.com/yurisalesc/go-api",
+      "description": "A simple API with Go, Postgres, Docker and Clean Architecture",
+      "language": "Go",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-06-21T02:35:44Z",
+      "fork": false
+    },
+    {
+      "name": "refactoring",
+      "url": "https://github.com/yurisalesc/refactoring",
+      "description": "My studies on the \"Refactoring\" book from Martin Fowler",
+      "language": "JavaScript",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-06-15T14:16:23Z",
+      "fork": false
+    },
+    {
+      "name": "llama3-rag",
+      "url": "https://github.com/yurisalesc/llama3-rag",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-06-11T18:34:36Z",
+      "fork": false
+    },
+    {
+      "name": "optimizing-your-django-orm-queries-talk",
+      "url": "https://github.com/yurisalesc/optimizing-your-django-orm-queries-talk",
+      "description": "Palestra dada no 12º Meetup GruPy-RN Mossoró",
+      "language": "Python",
+      "stars": 2,
+      "homepage": null,
+      "updated": "2024-05-31T10:26:55Z",
+      "fork": false
+    },
+    {
+      "name": "cccat16_1",
+      "url": "https://github.com/yurisalesc/cccat16_1",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "homepage": null,
+      "updated": "2024-04-05T00:12:44Z",
+      "fork": true
+    },
+    {
+      "name": "educa",
+      "url": "https://github.com/yurisalesc/educa",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2023-09-15T02:37:09Z",
+      "fork": false
+    },
+    {
+      "name": "spotify-openai",
+      "url": "https://github.com/yurisalesc/spotify-openai",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": null,
+      "updated": "2023-07-15T01:18:20Z",
+      "fork": false
+    }
+  ],
+  "devLive": true,
+  "githubLive": true,
+  "syncedAt": "2026-12-19T12:14:51.694Z"
+}
